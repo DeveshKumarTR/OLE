@@ -1,0 +1,39 @@
+# Compiled Java classes
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Database files
+*.mdb
+*.accdb
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build directories
+build/
+target/
+dist/
+out/
